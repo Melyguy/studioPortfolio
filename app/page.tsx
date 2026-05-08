@@ -1,5 +1,8 @@
+import Link from "next/link";
 import ProjectShowcase from "./Components/ProjectShowcase";
 import TitleChanging from "./Components/TitleChanging";
+import { FaGithub, FaItchIo, FaYoutube  } from "react-icons/fa6";
+import GithubPFP from "./Components/GithubPFP";
 
 export default function Home() {
   return (
@@ -38,6 +41,21 @@ export default function Home() {
             <button className="bg-zinc-50 border-b border-zinc-700 hover:bg-zinc-700 w-[75%] h-12 text-black hover:text-white font-bold py-2 px-4 rounded text-start transition-all duration-200 hover:scale-101 hover:shadow-lg cursor-pointer">
               ACTIVITY
             </button></div>
+            
+          <div className="flex w-[25%] h-fit gap-5">
+          <Link href={"https://github.com/Melyguy"} target="/" className=" text-3xl text-black hover:text-white group">
+            <FaGithub className="group-hover:hidden flex" />
+            <GithubPFP></GithubPFP>
+          </Link>
+                   <Link href={"https://www.youtube.com/@3XMelly"} target="/" className=" text-3xl text-black hover:text-white group">
+            <FaYoutube  className="group-hover:hidden flex" />
+            <GithubPFP></GithubPFP>
+          </Link>
+                   <Link href={"https://zkeler.itch.io/"} target="/" className=" text-3xl text-black hover:text-white group">
+            <FaItchIo  className="group-hover:hidden flex" />
+            <GithubPFP></GithubPFP>
+          </Link>
+          </div>
           </div>
 
 
